@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**localhostpooh/localhostpooh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">˗ˏˋ ♡ welcome to my little world ♡ ˎˊ˗</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  ˚₊‧꒰ა ✧ ໒꒱ ‧₊˚
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <i>✿ a little corner for things i create, explore & share ✿</i>
+</p>
+
+<hr>
+
+<h2 align="center">˚₊‧ about this space ‧₊˚</h2>
+
+> ✧ a collection of little projects and ideas  
+> ✧ websites, experiments and digital creations  
+> ✧ things i make just because i feel like it ♡
+
+<hr>
+
+<h2>✿ things you'll find here ✿</h2>
+
+> ✧ little websites & interactive experiences  
+> ✧ creative experiments  
+> ✧ tech discoveries and random ideas  
+> ✧ projects made with curiosity ♡
+
+<hr>
+
+<p align="center">
+  ˚₊‧꒰ა made with curiosity & imagination ໒꒱‧₊˚
+</p>
+
+<h3 align="center"><i>happy exploring ♡</i></h3>
